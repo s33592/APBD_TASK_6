@@ -1,0 +1,19 @@
+﻿namespace TASK_6.DTOs
+{
+    public class AppointmentDetailsDto
+    {
+        public int IdAppointment { get; set; }
+        public DateTime AppointmentDate { get; set; }
+        public string Status { get; set; } = string.Empty;
+        public string Reason { get; set; } = string.Empty;
+        public string? InternalNotes { get; set; }
+        public string PatientFirstName { get; set; } = string.Empty;
+        public string PatientLastName { get; set; } = string.Empty;
+        public string PatientEmail { get; set; } = string.Empty;
+        public string? PatientPhone { get; set; }
+        public string DoctorFullName { get; set; } = string.Empty;
+        public string SpecializationName { get; set; } = string.Empty;
+        public string LicenseNumber { get; set; } = string.Empty;
+
+    }
+}
