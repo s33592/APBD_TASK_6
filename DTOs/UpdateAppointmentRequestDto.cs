@@ -1,0 +1,15 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace TASK_6.DTOs
+{
+    public class UpdateAppointmentRequestDto
+    {
+        [Required]
+        public int IdPatient { get; set; }
+        public int IdDoctor { get; set; }
+        public DateTime AppointmentDate { get; set; }
+        public string Status { get; set; } = string.Empty;
+        public string Reason { get; set; } = string.Empty;
+        public string? InternalNotes { get; set; } = string.Empty;
+    }
+}
